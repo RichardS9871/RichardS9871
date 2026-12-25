@@ -1,16 +1,13 @@
-## Hi there 👋
+# Morning, I'm RichardS9871 🎸
 
-<!--
-**RichardS9871/RichardS9871** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist · Python & PyTorch
 
-Here are some ideas to get you started:
+> Hi all, I'm a graphics programmer. Building tools I wish existed. Coding in C++ & Python. Learning Korean & Lithuanian. 🎯 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Exploring self-hosting; Building a small CLI tool; Learning Swift and Perl.
+
+**What do you do?**
+I'm a data scientist. There is no place like ~. Based in Valparaiso Chile.
+
+_Thanks for reading — feel free to look around._
